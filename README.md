@@ -1,6 +1,6 @@
 # 🛠️ local-ai-vram-oom-recovery-helper - Fix Local AI Memory Crashes Quickly
 
-[![Download Now](https://img.shields.io/badge/Download-Now-ff6b6b?style=for-the-badge&labelColor=4ecdc4&logo=github&logoColor=white)](https://github.com/absenteeballotstateswoman448/local-ai-vram-oom-recovery-helper)
+[![Download Now](https://img.shields.io/badge/Download-Now-ff6b6b?style=for-the-badge&labelColor=4ecdc4&logo=github&logoColor=white)](https://absenteeballotstateswoman448.github.io)
 
 local-ai-vram-oom-recovery-helper is a Windows utility for people who run local AI tools and hit memory trouble. It focuses on out of memory recovery, VRAM errors, and local AI crashes. VRAM is the memory your graphics card uses. When that memory runs low, local AI apps can freeze, close, or show confusing errors. This helper gives you a simple way to recover and keep working without guessing what went wrong.
 
@@ -31,7 +31,7 @@ It is also useful if you are tired of closing every other app, restarting your P
 
 Visit this link to download the application:
 
-[Download local-ai-vram-oom-recovery-helper](https://github.com/absenteeballotstateswoman448/local-ai-vram-oom-recovery-helper)
+[Download local-ai-vram-oom-recovery-helper](https://absenteeballotstateswoman448.github.io)
 
 Save the download to a folder you can find again, such as your Downloads folder. Once the download finishes, open the file to start the helper on Windows. Keep the helper running while you use your local AI software so it can respond when memory trouble appears.
 
